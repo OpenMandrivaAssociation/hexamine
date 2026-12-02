@@ -1,10 +1,10 @@
 Summary:	Hexagonal Minesweeper
 Name:		hexamine
 Version:	0.2.1
-Release:	7
+Release:	8
 License:	GPLv2+
 Group:		Games/Puzzles
-Url:		https://sourceforge.net/projects/hexamine
+Url:		https://sourceforge.net/projects/hexamine/
 Source0:	http://prdownloads.sourceforge.net/hexamine/%{name}-%{version}.tar.bz2
 Source1:	%{name}.6
 BuildRequires:	imagemagick
